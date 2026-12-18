@@ -4,28 +4,28 @@ title: Timeline
 subtitle: For MDS-CL Capstone Projects
 ---
 
-<p style="text-align: center;">This year’s capstone course will run <b>May-June, 2026</b> (~8 weeks).</p>
+<p style="text-align: center;">This year’s capstone course will run <b>May-June, 2027</b> (~8 weeks).</p>
 
 <p style="text-align: center;"><b>The soft deadline for UBC Capstone proposals is Nov 3rd. And the hard deadline is Nov 28th.</b> Proposals sent in by Nov 3rd will receive feedback (that will hopefully increase their chances of being selected).</p> 
 
 | Event  | Deadline/Period |
 | :------------- | :------------- |
-| Call for Capstone proposals opens | August 15, 2025 |
-| Suggested initial submission of proposal  | November 3, 2025 |
-| Proposal deadline | November 28, 2025 |
-| Confirmation email and next steps sent to partner | December 5, 2025 |
-| Partners submit video presentations | December 12th - January 17th, 2026 |
-| Capstone fair | February 6th, 2026 |
-| Students rate the projects  | February 20th, 2026 |
-| Partners confirm legal templates with their legal departments | March 1st, 2026 |
-| Partners demonstrate proof of data | March 1st, 2026 |
-| Students are assigned to projects  | March 17th, 2026 |
-| Partners provide Faculty Mentors with data  | April 1st, 2026 |
-| Partners and students submit signed legal documents | April 15th, 2026 |
-| Kickoff meetings | April, 2026 |
-| Kickoff/Coding Challenge | April 29th-30th, 2026 |
-| Project | May 1st - June 25th, 2026 |
-| Year-End Celebration | June 26th, 2026 |
+| Call for Capstone proposals opens | August 15, 2026 |
+| Suggested initial submission of proposal  | November 3, 2026 |
+| Proposal deadline | November 28, 2026 |
+| Confirmation email and next steps sent to partner | December 2026 |
+| Partners submit video presentations | January 29, 2027 |
+| Capstone fair | February 25, 2027 |
+| Students rank the projects  | March 5, 2027 |
+| Partners confirm legal templates with their legal departments | March 12, 2027 |
+| Partners demonstrate proof of data | March 12, 2027 |
+| Students are assigned to projects  | March 19th, 2027 |
+| Partners provide Faculty Mentors with data  | April 1st, 2027 |
+| Partners and students submit signed legal documents | April 15th, 2027 |
+| Kickoff meetings | April, 2027 |
+| Kickoff/Coding Challenge | April 29th-30th, 2027 |
+| Project | May 1st - June 25th, 2027 |
+| Year-End Celebration | June 26th, 2027 (TBC) |
 
 
 ### Proposal revision process 
